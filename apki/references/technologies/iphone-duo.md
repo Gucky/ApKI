@@ -7,7 +7,8 @@ Use these Apple primary sources when adapting an app to iPhone Duo’s outer and
 - [Get ready for iPhone Duo](https://developer.apple.com/iphone-duo/) — launch hub for videos, developer activities, Xcode, documentation, and design resources
 - [Preparing your app for iPhone Duo](https://developer.apple.com/documentation/technologyoverviews/preparing-your-app-for-iphone-duo) — implementation overview covering resizing, vertical bars, arrangement views, reserved regions, cameras, and testing across displays and poses
 - [Designing for iPhone Duo](https://developer.apple.com/design/human-interface-guidelines/designing-for-iphone-duo) — HIG guidance covering anatomy, poses, dynamic layouts, reserved regions, split and arrangement views, and vertical controls
-- Verified: `2026-10-22`
+- [Three steps to make your app shine on iPhone Duo](https://developer.apple.com/iphone-duo/prepare/) — SDK-dependent behavior, resizability review, simulator testing, and submission preparation
+- Verified: `2026-11-03`
 
 The launch hub currently lists **six Tech Talks** and three Group Lab recordings. “Get ready for iPhone Duo” is the hub’s title, not a seventh Tech Talk. The Apple video catalogue includes four recorded Group Labs.
 
@@ -30,6 +31,15 @@ Open each video page for its current chapter summaries, code examples, related v
 - [iPhone Duo Group Lab — recording 285](https://developer.apple.com/videos/play/meet-with-apple/285/) — layouts across displays and poses, the hinge, Split View multitasking, and camera experiences
 
 The complete collection metadata is in [Meet with Apple](../videos/other/meet-with-apple.md).
+
+## Apple developer answers and submission
+
+- [A Summary of the iPhone Duo Group Labs](https://developer.apple.com/forums/thread/847644) — Apple DTS answers and links to implementation guidance; follow the underlying documentation for API contracts
+- Group Lab Q&A collections: [Photos and Camera](https://developer.apple.com/forums/activities/1659080), [SwiftUI](https://developer.apple.com/forums/activities/1664080), and [UIKit](https://developer.apple.com/forums/activities/1670080). Check the authorship of individual forum answers.
+- [App Store asset best practices and resources](https://developer.apple.com/app-store/asset-best-practices/)
+- [Screenshot specifications](https://developer.apple.com/help/app-store-connect/reference/app-information/screenshot-specifications) and [App preview specifications](https://developer.apple.com/help/app-store-connect/reference/app-information/app-preview-specifications)
+- [Manage your App Store assets](https://developer.apple.com/help/app-store-connect/manage-app-information/manage-your-app-store-assets)
+- [Xcode and Distribution](xcode-and-distribution.md) — submission requirements, review, privacy, and accessibility-label routes
 
 ## Related WWDC sessions
 

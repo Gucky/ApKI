@@ -6,6 +6,7 @@ Use these repositories for compiler, package-manager, language-server, and langu
 
 - [swiftlang/sourcekit-lsp](https://github.com/swiftlang/sourcekit-lsp) — Language Server Protocol implementation for Swift and C-based languages
 - [swiftlang/swift](https://github.com/swiftlang/swift) — The Swift Programming Language
+- [swiftlang/swift-build](https://github.com/swiftlang/swift-build) — A high-level build system based on llbuild, used by Xcode, Swift Playground, and the Swift Package Manager
 - [swiftlang/swift-corelibs-xctest](https://github.com/swiftlang/swift-corelibs-xctest) — The XCTest Project, A Swift core library for providing unit test support
 - [swiftlang/swift-driver](https://github.com/swiftlang/swift-driver) — Swift compiler driver reimplementation in Swift
 - [swiftlang/swift-foundation](https://github.com/swiftlang/swift-foundation) — The Foundation project

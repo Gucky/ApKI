@@ -3,7 +3,7 @@
 The current Apple Technology directory, listed alphabetically. Entries are framework/topic landing pages, not frozen API documentation; use the Apple link for the current canonical detail.
 
 - Source: [https://developer.apple.com/tutorials/data/documentation/technologies.json](https://developer.apple.com/tutorials/data/documentation/technologies.json)
-- Index updated: `2026-10-22T14:34:41Z`
+- Index updated: `2026-11-03T16:11:02Z`
 - Frameworks and technology topics: **401**
 
 - [Accelerate](https://developer.apple.com/documentation/accelerate)

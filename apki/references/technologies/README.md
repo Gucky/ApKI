@@ -20,5 +20,7 @@ Read a technology index when a request names a commonly used component or API ty
 - [Intelligence and Guidance](intelligence-and-guidance.md) — Foundation Models, TipKit, and related primary sources
 - [Platforms and Quality](platforms-and-quality.md) — AppKit, watchOS, tvOS, AR/visionOS, testing, diagnostics, and accessibility
 - [iPhone Duo](iphone-duo.md) — Apple’s launch hub, implementation overview, HIG guidance, six Tech Talks, and Group Labs covering adaptive layouts, bars, multiple displays and scenes, the hinge, and cameras
+- [Touch on Mac](touch-on-mac.md) — touch interaction, AppKit gesture recognition, macOS design guidance, and Live Activities on Mac
+- [Xcode and Distribution](xcode-and-distribution.md) — coding intelligence and agents, JSON project format, release notes, App Review, privacy, accessibility labels, and submission assets
 - [Data and Integrations](data-and-integrations.md) — Core Data, CloudKit, Combine, authentication, embedded web content, and Safari
 - [Machine Learning and Charts](machine-learning-and-charts.md) — Core ML and Swift Charts entry points
