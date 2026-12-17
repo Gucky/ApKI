@@ -2,7 +2,7 @@
 
 Use these Apple primary sources for preparing Mac apps for touch input, adapting gestures and interaction design, and bringing Live Activities to Mac.
 
-- Verified: `2026-11-03`
+- Verified: `2026-12-17`
 
 ## Primary sources
 
@@ -15,8 +15,9 @@ Use these Apple primary sources for preparing Mac apps for touch input, adapting
 - [Bring Touch to your Mac app](https://developer.apple.com/videos/play/tech-talks/111468/) — implementation entry point for touch in Mac apps
 - [Design for touch on Mac](https://developer.apple.com/videos/play/tech-talks/111456/) — adapting Mac interaction design to touch
 - [Bring Live Activities to Mac](https://developer.apple.com/videos/play/tech-talks/111467/) — Live Activity experiences on Mac
+- [Touch on Mac Group Lab — November 18](https://developer.apple.com/videos/play/meet-with-apple/292/) and [Touch on Mac Group Lab — November 19](https://developer.apple.com/videos/play/meet-with-apple/293/) — recorded developer Q&As on Touch on Mac.
 
-Open the video detail pages for transcripts, code, and related resources. The full collection is in [Tech Talks](../videos/other/tech-talks.md).
+Open the video detail pages for transcripts, code, and related resources. Browse the collections in [Tech Talks](../videos/other/tech-talks.md) and [Meet with Apple](../videos/other/meet-with-apple.md).
 
 ## Implementation routes
 

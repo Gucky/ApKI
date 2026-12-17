@@ -8,7 +8,7 @@ Use these Apple primary sources when adapting an app to iPhone Duo’s outer and
 - [Preparing your app for iPhone Duo](https://developer.apple.com/documentation/technologyoverviews/preparing-your-app-for-iphone-duo) — implementation overview covering resizing, vertical bars, arrangement views, reserved regions, cameras, and testing across displays and poses
 - [Designing for iPhone Duo](https://developer.apple.com/design/human-interface-guidelines/designing-for-iphone-duo) — HIG guidance covering anatomy, poses, dynamic layouts, reserved regions, split and arrangement views, and vertical controls
 - [Three steps to make your app shine on iPhone Duo](https://developer.apple.com/iphone-duo/prepare/) — SDK-dependent behavior, resizability review, simulator testing, and submission preparation
-- Verified: `2026-11-03`
+- Verified: `2026-12-17`
 
 The launch hub currently lists **six Tech Talks** and three Group Lab recordings. “Get ready for iPhone Duo” is the hub’s title, not a seventh Tech Talk. The Apple video catalogue includes four recorded Group Labs.
 
@@ -55,4 +55,4 @@ The complete collection metadata is in [Meet with Apple](../videos/other/meet-wi
 
 ## Time-sensitive material
 
-The launch hub’s Xcode beta, workshops, live Q&As, and design-resource availability are time-sensitive. Check the live hub before reporting dates or availability.
+Check the live hub for current Xcode downloads, workshops, live Q&As, and design resources.

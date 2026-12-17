@@ -21,6 +21,13 @@ Use this as a fast path for an app action, entity, Shortcuts, Spotlight, Siri, o
 - [Adopting App Intents to support system experiences](https://developer.apple.com/documentation/appintents/adopting-app-intents-to-support-system-experiences)
 - [Widgets, Live Activities, and Controls](https://developer.apple.com/documentation/appintents/widgets-live-activities-and-controls)
 
+## Siri AI integration and evaluation
+
+- [Bringing custom actions and content to Siri](https://developer.apple.com/documentation/appintents/bringing-custom-actions-and-content-to-siri)
+- [Orchestrating complex actions with app skills](https://developer.apple.com/documentation/appintents/orchestrating-complex-actions-with-app-skills)
+- [Siri Evaluations](https://developer.apple.com/documentation/sirievaluations) — evaluate how Siri uses your app’s intents and entities.
+- [Siri AI developer preview announcement](https://developer.apple.com/news/?id=gdk2umrf) — preview context. Follow the documentation for current platform availability.
+
 ## Focused Apple sessions
 
 - [Discover new capabilities in the App Intents framework (WWDC26)](https://developer.apple.com/videos/play/wwdc2026/345/) — current App Intents additions.

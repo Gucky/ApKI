@@ -4,7 +4,7 @@ Curated official repositories from [Apple](https://github.com/apple) and [SwiftL
 
 ## Categories
 
-- [Libraries](libraries.md) — 31 repositories
+- [Libraries](libraries.md) — 32 repositories
 - [Developer Tooling](tooling.md) — 12 repositories
-- [Apple-Platform Integrations](platform-integrations.md) — 6 repositories
+- [Apple-Platform Integrations](platform-integrations.md) — 7 repositories
 - [Toolchain and Evolution](toolchain-and-evolution.md) — 11 repositories

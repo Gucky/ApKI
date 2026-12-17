@@ -1,7 +1,7 @@
 # WWDC26
 
 - Source catalogue: [https://developer.apple.com/videos/all-videos/](https://developer.apple.com/videos/all-videos/)
-- Index updated: `2026-11-03T16:11:02Z`
+- Index updated: `2026-12-17T21:57:34Z`
 - Videos: **138**
 
 - [Accessibility Technologies Group Lab](https://developer.apple.com/videos/play/wwdc2026/8005/) — Join us online for a deep dive into WWDC26 with Apple engineers and designers to ask questions, get advice, and follow the discussion about the week's biggest accessibility technologies announcements. Conducted in English. (60:41 · accessibility-&-inclusion · ios, ipados, macos, tvos, visionos, watchos)

@@ -3,8 +3,8 @@
 The current Apple Technology directory, listed alphabetically. Entries are framework/topic landing pages, not frozen API documentation; use the Apple link for the current canonical detail.
 
 - Source: [https://developer.apple.com/tutorials/data/documentation/technologies.json](https://developer.apple.com/tutorials/data/documentation/technologies.json)
-- Index updated: `2026-11-03T16:11:02Z`
-- Frameworks and technology topics: **401**
+- Index updated: `2026-12-17T21:57:34Z`
+- Frameworks and technology topics: **404**
 
 - [Accelerate](https://developer.apple.com/documentation/accelerate)
 - [Accessibility](https://developer.apple.com/documentation/accessibility)
@@ -129,6 +129,7 @@ The current Apple Technology directory, listed alphabetically. Entries are frame
 - [CrashReportExtension](https://developer.apple.com/documentation/crashreportextension)
 - [Create ML](https://developer.apple.com/documentation/createml)
 - [Create ML Components](https://developer.apple.com/documentation/createmlcomponents)
+- [Creator Studio Document Exporting API](https://developer.apple.com/documentation/creatorstudiodocumentexportingapi)
 - [CryptoTokenKit](https://developer.apple.com/documentation/cryptotokenkit)
 - [Darwin Notify](https://developer.apple.com/documentation/darwinnotify)
 - [DataDetection](https://developer.apple.com/documentation/datadetection)
@@ -201,13 +202,14 @@ The current Apple Technology directory, listed alphabetically. Entries are frame
 - [IOSurface](https://developer.apple.com/documentation/iosurface)
 - [IOUSBHost](https://developer.apple.com/documentation/iousbhost)
 - [iTunes Library](https://developer.apple.com/documentation/ituneslibrary)
-- [iWork Document Exporting API](https://developer.apple.com/documentation/iworkdocumentexportingapi)
 - [JavaScriptCore](https://developer.apple.com/documentation/javascriptcore)
 - [Journaling Suggestions](https://developer.apple.com/documentation/journalingsuggestions)
 - [Kernel](https://developer.apple.com/documentation/kernel)
+- [Keynote Interchange Format](https://developer.apple.com/documentation/keynoteinterchangeformat)
 - [Latent Semantic Mapping](https://developer.apple.com/documentation/latentsemanticmapping)
 - [LightweightCodeRequirements](https://developer.apple.com/documentation/lightweightcoderequirements)
 - [Link Presentation](https://developer.apple.com/documentation/linkpresentation)
+- [LinkSecurity](https://developer.apple.com/documentation/linksecurity)
 - [LiveCommunicationKit](https://developer.apple.com/documentation/livecommunicationkit)
 - [LivePhotosKit JS](https://developer.apple.com/documentation/livephotoskitjs)
 - [Local Authentication](https://developer.apple.com/documentation/localauthentication)
@@ -277,7 +279,7 @@ The current Apple Technology directory, listed alphabetically. Entries are frame
 - [Playground Support](https://developer.apple.com/documentation/playgroundsupport)
 - [Preference Panes](https://developer.apple.com/documentation/preferencepanes)
 - [Professional Video Applications](https://developer.apple.com/documentation/professional_video_applications)
-- [ProximityReader](https://developer.apple.com/documentation/proximityreader)
+- [Proximity Reader](https://developer.apple.com/documentation/proximityreader)
 - [Push to Talk](https://developer.apple.com/documentation/pushtotalk)
 - [PushKit](https://developer.apple.com/documentation/pushkit)
 - [Quartz](https://developer.apple.com/documentation/quartz)
@@ -320,6 +322,7 @@ The current Apple Technology directory, listed alphabetically. Entries are frame
 - [ShazamKit](https://developer.apple.com/documentation/shazamkit)
 - [Sign in with Apple](https://developer.apple.com/documentation/signinwithapple)
 - [simd](https://developer.apple.com/documentation/accelerate/simd-library)
+- [Siri Evaluations](https://developer.apple.com/documentation/sirievaluations)
 - [Siri Event Suggestions Markup](https://developer.apple.com/documentation/sirieventsuggestionsmarkup)
 - [SiriKit](https://developer.apple.com/documentation/sirikit)
 - [SiriKit Cloud Media](https://developer.apple.com/documentation/sirikitcloudmedia)

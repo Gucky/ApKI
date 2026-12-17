@@ -4,6 +4,7 @@ Use this as a fast path for a named Swift type or concurrency feature, then cont
 
 - Apple reference: [Swift](https://developer.apple.com/documentation/swift)
 - Official language guide: [The Swift Programming Language](https://docs.swift.org/latest/documentation/the-swift-programming-language/)
+- Official toolchain releases and downloads: [Install Swift](https://www.swift.org/install/) and [Swift release announcements](https://forums.swift.org/c/general-announce/24)
 - Component links last verified: `2026-10-22T14:39:47Z`
 
 ## Core language and standard library

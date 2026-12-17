@@ -2,11 +2,13 @@
 
 Use these source hubs when a request is broader than a single framework or WWDC session.
 
-- Index updated: `2026-11-03`
+- Index updated: `2026-12-17`
 
 ## News and current changes
 
 - [Hello Developer](https://developer.apple.com/hello/) — newsletter editions for discovering newly published Apple resources; follow the linked primary pages for current detail.
+- [Hello Developer — December 2026](https://developer.apple.com/hello/december26/) — Xcode agentic coding videos, Touch on Mac Group Labs, and new Foundation Models and Siri documentation.
+- [Hello Developer — November 2026](https://developer.apple.com/hello/november26/) — App Review help, subscription options, and iPhone Duo camera guidance.
 - [Hello Developer — October 2026](https://developer.apple.com/hello/october26/) — discovery source for iPhone Duo preparation, Xcode project format changes, documentation, and developer activities; event registrations may have expired.
 - [Latest News](https://developer.apple.com/news/)
 - [Documentation Updates](https://developer.apple.com/documentation/updates) — framework and documentation changes
@@ -23,7 +25,7 @@ Use these source hubs when a request is broader than a single framework or WWDC 
 
 - [Xcode](https://developer.apple.com/xcode/)
 - [Submit your apps and games today](https://developer.apple.com/app-store/submitting/)
-- [Upcoming Requirements](https://developer.apple.com/news/upcoming-requirements/)
+- [Upcoming Requirements](https://developer.apple.com/support/upcoming-requirements/)
 - For project formats, coding agents, review, privacy, accessibility labels, and submission assets, use [Xcode and Distribution](technologies/xcode-and-distribution.md).
 
 ## Developer documentation
